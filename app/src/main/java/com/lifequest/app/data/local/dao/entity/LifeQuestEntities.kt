@@ -1,4 +1,3 @@
-```kotlin
 package com.lifequest.app.data.local.entity
 
 import androidx.room.Entity
@@ -156,4 +155,3 @@ data class TransactionLogEntity(
     val epochDay: Long,
     val timestamp: Long = System.currentTimeMillis()
 )
-```
